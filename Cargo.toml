@@ -57,7 +57,7 @@ regex = "1"
 lazy_static = "1"
 
 # セキュリティ
-jsonwebtoken = "9"
+jsonwebtoken = "10"
 sha2 = "0.10"
 base64 = "0.22"
 
